@@ -5,7 +5,7 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
-    "start": "next start --port 30002",
+    "start": "next start --port 30003",
     "start:dev": "next start",
     "prod": "next build && next start",
     "lint": "next lint --fix",
