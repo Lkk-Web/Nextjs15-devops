@@ -1,0 +1,116 @@
+{
+  "app": {
+    "title": "Feature Testing Lab",
+    "subtitle": "Modern theme system based on Tailwind CSS 4.x & MobX state management demo"
+  },
+  "metadata": {
+    "site": {
+      "title": "Feature Testing Lab - Modern Frontend Technology",
+      "description": "A modern frontend technology testing platform based on Next.js 15 + Tailwind CSS 4.x + MobX, focusing on the practice and verification of the latest technologies",
+      "keywords": [
+        "Next.js",
+        "Tailwind CSS",
+        "MobX",
+        "TypeScript",
+        "i18n",
+        "Theme Switch",
+        "State Management",
+        "Responsive"
+      ],
+      "author": "Development Team"
+    },
+    "pages": {
+      "home": {
+        "title": "Theme Testing - Feature Testing Lab",
+        "description": "Experience Tailwind CSS 4.x multi-theme switching functionality with 7 beautiful themes, zero-flicker switching, and perfect user experience",
+        "keywords": [
+          "Theme Switch",
+          "Tailwind CSS 4.x",
+          "Dark Mode",
+          "CSS Variables",
+          "Responsive Design"
+        ]
+      },
+      "counter": {
+        "title": "MobX State Management Testing - Feature Testing Lab",
+        "description": "Verify MobX's cross-component reactive state management capabilities through multiple independent components, including computed properties, state persistence, and cross-page state retention",
+        "keywords": [
+          "MobX",
+          "State Management",
+          "Reactive",
+          "Computed Properties",
+          "State Persistence",
+          "Cross-Component Communication"
+        ]
+      }
+    }
+  },
+  "navigation": {
+    "home": "Overview",
+    "homeDesc": "Project Features Overview",
+    "homeShort": "Home",
+    "themeTest": "Themes",
+    "themeTestDesc": "Multi-theme Switch",
+    "themeShort": "Theme",
+    "mobxTest": "MobX Test",
+    "mobxTestDesc": "State Management",
+    "mobxShort": "MobX",
+    "seoTest": "SEO Test",
+    "seoTestDesc": "SEO Validation",
+    "seoShort": "SEO",
+    "errorBoundary": "Error Boundary",
+    "errorBoundaryDesc": "ErrorBoundary Error Handling Test",
+    "errorBoundaryShort": "Error"
+  },
+  "seo": {
+    "title": "SEO Testing",
+    "description": "Comprehensive testing and validation of SEO configurations, including meta tags, Open Graph, Twitter Card, etc.",
+    "metaTags": "Meta Tags",
+    "structuredData": "Structured Data",
+    "tools": "SEO Tools",
+    "configuration": "Configuration"
+  },
+  "language": {
+    "switch": "Switch Language",
+    "chinese": "中文",
+    "english": "English"
+  },
+  "debug": {
+    "title": "Debug Information",
+    "currentTheme": "Current Theme",
+    "themeClass": "Theme Class",
+    "htmlClasses": "HTML Classes",
+    "initialized": "Initialized",
+    "yes": "Yes",
+    "no": "No",
+    "checking": "Checking..."
+  },
+  "footer": {
+    "currentState": "Current State",
+    "counter": "Counter",
+    "themeSwitch": "Theme Switch",
+    "times": "times",
+    "techStack": "Tailwind CSS 4.x + MobX + TypeScript"
+  },
+  "stats": {
+    "vsLastMonth": "vs last month"
+  },
+  "project": {
+    "progress": "Progress",
+    "status": {
+      "completed": "Completed",
+      "inProgress": "In Progress",
+      "planning": "Planning",
+      "unknown": "Unknown"
+    }
+  },
+  "themes": {
+    "light": "Light",
+    "dark": "Dark",
+    "blue": "Blue",
+    "green": "Green",
+    "purple": "Purple",
+    "orange": "Orange",
+    "red": "Red"
+  }
+}

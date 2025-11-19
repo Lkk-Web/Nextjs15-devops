@@ -1,0 +1,12 @@
+/* 导入 Tailwind CSS 和动画 */
+@import "tailwindcss";
+@import "tw-animate-css";
+
+/* 导入分离的样式文件 */
+@import "../styles/theme.css";
+@import "../styles/base.css";
+@import "../styles/components.css";
+@import "../styles/utilities.css";
+
+/* 自定义变体 */
+@custom-variant dark (&:is(.dark *));
