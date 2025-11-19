@@ -11,12 +11,12 @@ module.exports = {
       max_memory_restart: "1G",
       env: {
         NODE_ENV: "production",
-        PORT: 30002,
+        PORT: 30003,
         NEXT_PUBLIC_BASE_PATH: "/nextjs",
       },
       env_production: {
         NODE_ENV: "production",
-        PORT: 30002,
+        PORT: 30003,
         NEXT_PUBLIC_BASE_PATH: "/nextjs",
       },
     },
